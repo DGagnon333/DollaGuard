@@ -1,0 +1,16 @@
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Infrastructure\obj\Debug\net9.0\DollaGuard.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Infrastructure\obj\Debug\net9.0\DollaGuard.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Infrastructure\obj\Debug\net9.0\DollaGuard.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Infrastructure\obj\Debug\net9.0\DollaGuard.Infrastructure.AssemblyInfo.cs
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Infrastructure\obj\Debug\net9.0\DollaGuard.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Infrastructure\obj\Debug\net9.0\DollaGuard.Infrastructure.sourcelink.json
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Infrastructure\bin\Debug\net9.0\DollaGuard.Infrastructure.deps.json
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Infrastructure\bin\Debug\net9.0\DollaGuard.Infrastructure.dll
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Infrastructure\bin\Debug\net9.0\DollaGuard.Infrastructure.pdb
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Infrastructure\bin\Debug\net9.0\DollaGuard.Models.dll
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Infrastructure\bin\Debug\net9.0\DollaGuard.Models.pdb
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Infrastructure\obj\Debug\net9.0\DollaGua.733E72D5.Up2Date
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Infrastructure\obj\Debug\net9.0\DollaGuard.Infrastructure.dll
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Infrastructure\obj\Debug\net9.0\refint\DollaGuard.Infrastructure.dll
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Infrastructure\obj\Debug\net9.0\DollaGuard.Infrastructure.pdb
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Infrastructure\obj\Debug\net9.0\ref\DollaGuard.Infrastructure.dll

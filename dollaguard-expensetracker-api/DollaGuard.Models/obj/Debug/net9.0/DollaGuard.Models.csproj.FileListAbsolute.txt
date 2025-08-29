@@ -1,0 +1,13 @@
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Models\bin\Debug\net9.0\DollaGuard.Models.deps.json
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Models\bin\Debug\net9.0\DollaGuard.Models.dll
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Models\bin\Debug\net9.0\DollaGuard.Models.pdb
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Models\obj\Debug\net9.0\DollaGuard.Models.csproj.AssemblyReference.cache
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Models\obj\Debug\net9.0\DollaGuard.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Models\obj\Debug\net9.0\DollaGuard.Models.AssemblyInfoInputs.cache
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Models\obj\Debug\net9.0\DollaGuard.Models.AssemblyInfo.cs
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Models\obj\Debug\net9.0\DollaGuard.Models.csproj.CoreCompileInputs.cache
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Models\obj\Debug\net9.0\DollaGuard.Models.sourcelink.json
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Models\obj\Debug\net9.0\DollaGuard.Models.dll
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Models\obj\Debug\net9.0\refint\DollaGuard.Models.dll
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Models\obj\Debug\net9.0\DollaGuard.Models.pdb
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Models\obj\Debug\net9.0\ref\DollaGuard.Models.dll
