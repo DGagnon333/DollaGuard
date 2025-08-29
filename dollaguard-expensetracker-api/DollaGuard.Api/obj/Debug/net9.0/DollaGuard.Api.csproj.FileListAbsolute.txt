@@ -92,3 +92,9 @@ C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker
 C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Api\obj\Debug\net9.0\DollaGuard.Api.pdb
 C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Api\obj\Debug\net9.0\DollaGuard.Api.genruntimeconfig.cache
 C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Api\obj\Debug\net9.0\ref\DollaGuard.Api.dll
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.Annotations.dll
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Api\obj\Debug\net9.0\compressed\19t70zzgwh-1sbi9kzjn3.gz
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Api\obj\Debug\net9.0\compressed\oppyeo8j3n-9bl4coam6n.gz
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Api\obj\Debug\net9.0\DollaGuard.Api.xml
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Api\bin\Debug\net9.0\DollaGuard.Api.staticwebassets.runtime.json
+C:\Users\degagnon\Documents\github\Personal\DollaGuard\dollaguard-expensetracker-api\DollaGuard.Api\bin\Debug\net9.0\DollaGuard.Api.xml

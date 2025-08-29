@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DollaGuard.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+13ac8ee33da383bb89a1f15c9440a9bc29313ea4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f4399d723f33b3c079aba61708ef841938576aae")]
 [assembly: System.Reflection.AssemblyProductAttribute("DollaGuard.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DollaGuard.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
