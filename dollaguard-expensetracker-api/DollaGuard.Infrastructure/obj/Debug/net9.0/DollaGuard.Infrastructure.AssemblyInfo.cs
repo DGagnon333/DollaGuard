@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DollaGuard.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f4399d723f33b3c079aba61708ef841938576aae")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+74bc280bfacec9c3fcf16b9ef1893784d5bab801")]
 [assembly: System.Reflection.AssemblyProductAttribute("DollaGuard.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DollaGuard.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

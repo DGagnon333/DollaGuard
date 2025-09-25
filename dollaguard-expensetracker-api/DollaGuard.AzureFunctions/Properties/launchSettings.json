@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "DollaGuard.AzureFunctions": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7047",
+      "launchBrowser": false
+    }
+  }
+}

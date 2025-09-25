@@ -1,0 +1,98 @@
+### DollaGuard Azure Functions API Tests
+
+### Get API Info
+GET http://localhost:7071/api/
+Content-Type: application/json
+
+### Health Check
+GET http://localhost:7071/api/health
+Content-Type: application/json
+
+### Register User
+POST http://localhost:7071/api/auth/register
+Content-Type: application/json
+
+{
+  "firstName": "John",
+  "lastName": "Doe",
+  "email": "john.doe@example.com",
+  "password": "Password123!"
+}
+
+### Login User
+POST http://localhost:7071/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "john.doe@example.com",
+  "password": "Password123!"
+}
+
+### Get User Expenses (requires JWT token from login)
+GET http://localhost:7071/api/expenses
+Authorization: Bearer YOUR_JWT_TOKEN_HERE
+Content-Type: application/json
+
+### Get Expenses with Filters
+GET http://localhost:7071/api/expenses?fromDate=2024-01-01&toDate=2024-12-31&category=Food
+Authorization: Bearer YOUR_JWT_TOKEN_HERE
+Content-Type: application/json
+
+### Create Expense (requires JWT token)
+POST http://localhost:7071/api/expenses
+Authorization: Bearer YOUR_JWT_TOKEN_HERE
+Content-Type: application/json
+
+{
+  "description": "Lunch at restaurant",
+  "amount": 25.50,
+  "currency": "USD",
+  "transactionDate": "2024-01-15T12:00:00Z",
+  "category": "Food",
+  "merchant": "Restaurant ABC",
+  "transactionType": "Expense",
+  "notes": "Business lunch",
+  "isRecurring": false
+}
+
+### Get Expense by ID (requires JWT token)
+GET http://localhost:7071/api/expenses/YOUR_EXPENSE_ID_HERE
+Authorization: Bearer YOUR_JWT_TOKEN_HERE
+Content-Type: application/json
+
+### Update Expense (requires JWT token)
+PUT http://localhost:7071/api/expenses/YOUR_EXPENSE_ID_HERE
+Authorization: Bearer YOUR_JWT_TOKEN_HERE
+Content-Type: application/json
+
+{
+  "description": "Updated lunch expense",
+  "amount": 30.00,
+  "transactionDate": "2024-01-15T12:00:00Z",
+  "category": "Food",
+  "merchant": "Restaurant ABC",
+  "notes": "Updated business lunch",
+  "isRecurring": false
+}
+
+### Delete Expense (requires JWT token)
+DELETE http://localhost:7071/api/expenses/YOUR_EXPENSE_ID_HERE
+Authorization: Bearer YOUR_JWT_TOKEN_HERE
+
+### Get Expense Categories (requires JWT token)
+GET http://localhost:7071/api/expenses/categories
+Authorization: Bearer YOUR_JWT_TOKEN_HERE
+Content-Type: application/json
+
+### Get Expense Merchants (requires JWT token)
+GET http://localhost:7071/api/expenses/merchants
+Authorization: Bearer YOUR_JWT_TOKEN_HERE
+Content-Type: application/json
+
+####################
+### Banking Accounts
+####################
+
+### Get User Banking Accounts (requires JWT token)
+GET http://localhost:7071/api/banking-accounts
+Authorization

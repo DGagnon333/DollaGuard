@@ -1,6 +1,6 @@
 @DollaGuard.Api_HostAddress = http://localhost:5274
 
-GET {{DollaGuard.Api_HostAddress}}/weatherforecast/
+GET {{DollaGuard.Api_HostAddress}}/swagger
 Accept: application/json
 
 ###

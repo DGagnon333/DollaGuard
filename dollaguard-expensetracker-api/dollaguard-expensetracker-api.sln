@@ -1,0 +1,42 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DollaGuard.Api", "DollaGuard.Api\DollaGuard.Api.csproj", "{27C69500-7F6C-F8D3-4675-80A74BB21118}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DollaGuard.Infrastructure", "DollaGuard.Infrastructure\DollaGuard.Infrastructure.csproj", "{5F0498B2-4B7D-E912-07AE-145F80699E92}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DollaGuard.Models", "DollaGuard.Models\DollaGuard.Models.csproj", "{CF787B62-DDB1-2AAF-05B6-433D0E30D7CF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DollaGuard.AzureFunctions", "DollaGuard.AzureFunctions\DollaGuard.AzureFunctions.csproj", "{944CEBF9-2FAE-45CB-86C5-00C237BB5241}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{27C69500-7F6C-F8D3-4675-80A74BB21118}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27C69500-7F6C-F8D3-4675-80A74BB21118}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27C69500-7F6C-F8D3-4675-80A74BB21118}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27C69500-7F6C-F8D3-4675-80A74BB21118}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5F0498B2-4B7D-E912-07AE-145F80699E92}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F0498B2-4B7D-E912-07AE-145F80699E92}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F0498B2-4B7D-E912-07AE-145F80699E92}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F0498B2-4B7D-E912-07AE-145F80699E92}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF787B62-DDB1-2AAF-05B6-433D0E30D7CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF787B62-DDB1-2AAF-05B6-433D0E30D7CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF787B62-DDB1-2AAF-05B6-433D0E30D7CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF787B62-DDB1-2AAF-05B6-433D0E30D7CF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{944CEBF9-2FAE-45CB-86C5-00C237BB5241}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{944CEBF9-2FAE-45CB-86C5-00C237BB5241}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{944CEBF9-2FAE-45CB-86C5-00C237BB5241}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{944CEBF9-2FAE-45CB-86C5-00C237BB5241}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8326B368-0361-4280-A12D-C53AAD339C5A}
+	EndGlobalSection
+EndGlobal
